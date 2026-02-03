@@ -1,0 +1,10 @@
+03/02/2026 10:52:49 CH: Log entry từ Thread 16 - index 3
+03/02/2026 10:52:49 CH: Log entry từ Thread 12 - index 0
+03/02/2026 10:52:49 CH: Log entry từ Thread 13 - index 1
+03/02/2026 10:52:49 CH: Log entry từ Thread 14 - index 2
+03/02/2026 10:52:49 CH: Log entry từ Thread 16 - index 6
+03/02/2026 10:52:49 CH: Log entry từ Thread 17 - index 4
+03/02/2026 10:52:49 CH: Log entry từ Thread 19 - index 8
+03/02/2026 10:52:49 CH: Log entry từ Thread 18 - index 5
+03/02/2026 10:52:49 CH: Log entry từ Thread 20 - index 7
+03/02/2026 10:52:49 CH: Log entry từ Thread 5 - index 9
